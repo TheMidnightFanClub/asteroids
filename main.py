@@ -29,12 +29,10 @@ def main():
 
     # Set up Asteroid class (but don't create any yet!)
     Asteroid.containers = (asteroids, updatable, drawable)
-    
+
     # Instantiate empty asteroid field
     AsteroidField.containers = (updatable,)
     asteroid_field = AsteroidField()
-
-
 
     # Core game loop
     while True:
