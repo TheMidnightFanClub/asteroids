@@ -35,6 +35,9 @@ def main():
     AsteroidField.containers = (updatable,)
     asteroid_field = AsteroidField()
 
+    # Set up Shot class
+    Shot.containers = (updatable, drawable)
+
     # Core game loop
     while True:
         log_state()
