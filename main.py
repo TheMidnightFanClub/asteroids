@@ -24,6 +24,7 @@ def main():
     updatable = pygame.sprite.Group()
     drawable = pygame.sprite.Group()
     asteroids = pygame.sprite.Group()
+    shots = pygame.sprite.Group()
     
     # Instantiate Player object BEFORE the game loop
     Player.containers = (updatable, drawable)
@@ -37,7 +38,7 @@ def main():
     asteroid_field = AsteroidField()
 
     # Set up Shot class
-    Shot.containers = (updatable, drawable)
+    Shot.containers = (shots, updatable, drawable)
 
     # Core game loop
     while True:
