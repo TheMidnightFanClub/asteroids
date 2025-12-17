@@ -27,8 +27,8 @@ class Asteroid(CircleShape):
             vel2 = self.velocity.rotate(-angle)
             asteroid_new1 = Asteroid(self.position.x, self.position.y, new_radius)
             asteroid_new2 = Asteroid(self.position.x, self.position.y, new_radius)
-            asteroid_new1.velocity = vel1 * 6.2
-            asteroid_new2.velocity = vel2 * 6.2
+            asteroid_new1.velocity = vel1 * 1.2
+            asteroid_new2.velocity = vel2 * 1.2
 
 
     
